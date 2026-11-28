@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "plugin-presets",
+  "description": "Plugin Presets: save sets of plugins, MCP servers and skills and switch them with a click.",
+  "owner": {
+    "name": "Giuseppe Bellamacina",
+    "url": "https://github.com/GiuseppeBellamacina"
+  },
+  "plugins": [
+    {
+      "name": "plugin-presets",
+      "description": "Save presets of plugins, MCP servers and skills and switch them with a click; two presets together switch on the union. A page to create, edit and delete them, a pane to pick, and a command and tool so Claude can apply one.",
+      "source": "./",
+      "category": "productivity",
+      "keywords": ["presets", "plugins", "mcp", "skills", "profiles", "mod"]
+    }
+  ]
+}

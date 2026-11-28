@@ -1,0 +1,12 @@
+{
+  "name": "plugin-presets",
+  "displayName": "Plugin Presets",
+  "version": "0.1.0",
+  "description": "Save presets of plugins, MCP servers and skills and switch them on or off with a click. Two presets together switch on the union of both. Claude can apply a preset, never create, edit or delete one.",
+  "author": { "name": "Giuseppe Bellamacina", "url": "https://github.com/GiuseppeBellamacina" },
+  "homepage": "https://github.com/GiuseppeBellamacina/plugin-presets",
+  "repository": "https://github.com/GiuseppeBellamacina/plugin-presets",
+  "license": "MIT",
+  "keywords": ["presets", "plugins", "mcp", "skills", "profiles", "mod"],
+  "types": "./types/index.d.ts"
+}
