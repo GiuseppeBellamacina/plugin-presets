@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The message after an apply is readable: one line each for the plugins, skills and MCP servers that actually changed, instead of one long line ending in the script's raw JSON. A file the script could not write is now reported as a failure.
+
 ## 0.1.0
 
 - Presets of plugins, MCP servers and skills, kept in `~/.claude/plugin-presets/presets.json`. Applying several presets switches on the union of them; everything else the plugin knows goes off, except the always-on items.

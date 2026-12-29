@@ -142,7 +142,7 @@ dialog::backdrop { background: rgba(20, 20, 19, 0.45); backdrop-filter: blur(2px
 .dlg .errors { padding: 10px 14px; border-radius: 14px; background: var(--danger-wash); color: var(--danger) }
 .dlg .foot { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; padding-top: 4px }
 #toast { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; z-index: 20; max-width: min(420px, calc(100vw - 32px)) }
-.toast { padding: 11px 16px; border-radius: 14px; background: var(--ink); color: var(--ground); box-shadow: 0 8px 28px var(--shadow); font-size: 13.5px }
+.toast { padding: 11px 16px; border-radius: 14px; background: var(--ink); color: var(--ground); box-shadow: 0 8px 28px var(--shadow); font-size: 13.5px; white-space: pre-line }
 @media (max-width: 640px) { .wrap { padding-inline: 16px } .title { font-size: 28px } .dlg .fields { grid-template-columns: 1fr } .dlg .where { max-width: 100% } }
 </style>
 </head>
